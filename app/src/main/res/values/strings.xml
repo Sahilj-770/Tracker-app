@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Cadence</string>
+    <string name="accessibility_service_label">Cadence Focus Shield</string>
+    <string name="accessibility_service_description">Detects when a blocked distracting app is opened during an active study session, recurring schedule, or after its daily limit is reached, and gently redirects you back to Cadence. Cadence never reads screen text, passwords, or personal messages.</string>
+    <string name="widget_small_label">Cadence Focus Ring</string>
+    <string name="widget_small_description">Shows today\'s study time and daily target progress.</string>
+    <string name="widget_medium_label">Cadence Quick Focus</string>
+    <string name="widget_medium_description">Shows study progress, remaining time, and a quick-start focus button.</string>
+    <string name="widget_large_label">Cadence Study Overview</string>
+    <string name="widget_large_description">Shows daily progress, upcoming study session, pending tasks, and screen time.</string>
+    <string name="nav_today">Today</string>
+    <string name="nav_focus">Focus</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_insights">Insights</string>
+    <string name="nav_friends">Friends</string>
+    <string name="notification_channel_timer_name">Active Focus Timer</string>
+    <string name="notification_channel_timer_desc">Persistent lock-screen countdown and session controls while studying.</string>
+    <string name="notification_channel_alerts_name">Session &amp; Break Alerts</string>
+    <string name="notification_channel_alerts_desc">Completion chimes for focus sessions, breaks, and upcoming scheduled blocks.</string>
+    <string name="notification_channel_summary_name">Daily Study Summary</string>
+    <string name="notification_channel_summary_desc">End-of-day reflection and gentle suggestions for tomorrow.</string>
+    <string name="notification_channel_limits_name">Screen-Time Warnings</string>
+    <string name="notification_channel_limits_desc">Heads-up notifications as you approach a daily app usage limit.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Calm, distraction-free Android study and focus app with session planning, hourglass timer, screen-time insights, app blocking, tasks, widgets, and study groups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Cadence" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/cadence_splash_bg</item>
+    </style>
+
+    <style name="Theme.Cadence.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/cadence_splash_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.Cadence</item>
+    </style>
+</resources>
